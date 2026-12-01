@@ -8,7 +8,7 @@ permalink: "/teaching/"
 
 # Teaching
 
-- ***Fall 2025, Fall 2026***, **Instructor**, ECSE 397/600 Efficient Deep Learning, Case Western Reserve University (new course). Students described it as "one of the most inspirational classes that they have taken at Case."
+- ***Fall 2025, Fall 2026***, **Instructor**, ECSE 397/600 Efficient Deep Learning, Case Western Reserve University (new course). One student described it as "one of the most inspirational classes that they have taken at Case."
 - ***Spring 2026, Spring 2027***, **Instructor**, ECSE 317/417 Computer Design: FPGA, Case Western Reserve University.
 - ***2016-2017***, **Teaching Assistant** at IIT Kharagpur for two undergraduate courses, Signals and Networks, and Analog Electronics.
 - ***2016-2018***, **Student mentor** of Student Welfare Group of IIT Kharagpur, having mentored 5 undergraduate students in their academic courses related to Electrical Engineering.

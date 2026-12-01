@@ -20,11 +20,11 @@ Before joining CWRU in January 2025, I was an Applied Scientist at Amazon AGI, w
 Highlights
 ----------
 
-* **Funding:** over $4M in research funding ($1.7M as lead PI), with support from NSF, ONR, AFRL, the VA, the NAIRR Pilot, and AMD.
+* **Funding:** research supported by NSF, ONR, AFRL, the VA, the NAIRR Pilot, and AMD.
 * **Research group:** 4 Ph.D. students and 2 undergraduate students. In its first year, the group published 11 conference and 3 journal papers.
 * **Publications:** over 60 peer-reviewed papers in venues such as ICLR, ICML, ECCV, ICASSP, IJCAI, DAC, ICCAD, DATE, ISLPED, TCAS-I, and Scientific Reports, including a best paper award nomination at VLSI-SoC 2022. Pre-training techniques I developed were incorporated into Amazon Nova.
 * **Service:** Track Chair, DAC 2027; Area Chair for ICML, NeurIPS, ICLR, and ICASSP; Technical Program Co-Chair, SiPS 2026; Treasurer, ISLPED 2026. See [Academic Service](/Academic-service/).
-* **Teaching:** I created ECSE 397/600 Efficient Deep Learning, which students described as "one of the most inspirational classes that they have taken at Case," and teach ECSE 317/417 Computer Design: FPGA.
+* **Teaching:** I teach ECSE 397/600 Efficient Deep Learning, a course I created, in the fall, and ECSE 317/417 Computer Design: FPGA in the spring. One student described Efficient Deep Learning as "one of the most inspirational classes that they have taken at Case."
 
 Recent News
 -----------
