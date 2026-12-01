@@ -68,5 +68,3 @@ Prospective Students
 --------------------
 
 I am looking for Ph.D. and M.S. students and research interns starting **Spring 2027 and Fall 2027**. Please email me at *gourav.datta@case.edu* and consider applying to <a href="https://engineering.case.edu/electrical-computer-and-systems-engineering/academics/computer-engineering/doctor-philosophy" style="color:#0645AD;">CWRU Computer Engineering</a>. You can find more about joining the group in the [student recruitment guide [PDF]](/files/student-recruitment.pdf){:target="_blank"} and on the [group website](https://datta-research-group.github.io/#join){:target="_blank"}.
-
-In my spare time, I like learning Mathematical Analysis, Modern Finance, Economics and Philosophy. I also like playing and watching soccer, and driving along the Pacific highway.
