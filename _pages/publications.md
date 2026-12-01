@@ -8,7 +8,7 @@ author_profile: true
 
 ---
 
-The current, complete list of our papers is on the [Datta Research Group publications page](https://datta-research-group.github.io/publications.html){:target="_blank"}. The entries below are selected earlier work. You can also find all publications on my [Google scholar](https://scholar.google.com/citations?user=hxSN-fcAAAAJ&hl=en){:target="_blank"} profile.
+The current, complete list of our papers is on the [Datta Research Group publications page](https://datta-research-group.github.io/publications.html){:target="_blank"}. The entries below are selected earlier work. You can also find all publications on my [Google scholar](https://scholar.google.com/citations?user=T1ko4ScAAAAJ&hl=en){:target="_blank"} profile.
 
 {% include base_path %}
 
